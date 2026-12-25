@@ -1,5 +1,7 @@
 # Truncating Singular Values Below the Noise Level
 
+Zenodo: [doi:10.5281/zenodo.24371055](https://doi.org/10.5281/zenodo.24371055) (all versions).
+
 Source, PDF and simulation code for the paper "Truncating Singular Values Below the Noise Level" by Yitzchak Shmalo.
 
 Let W = S + R, where S is an N x M matrix of fixed rank and R has independent N(0, 1/N) entries, with M/N tending to
