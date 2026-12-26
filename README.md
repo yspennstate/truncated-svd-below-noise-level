@@ -21,7 +21,7 @@ matrices.
 
 ## Contents
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `code/simulate.py`: draws W for c = 0.25, 1, 4 and three cutoffs, and records the measured errors beside the limits.
   Usage: `python code/simulate.py N seeds out.tsv` (numpy).
 - `code/table.py`: summarizes a draws file as in Table 1. Usage: `python code/table.py data/draws_N1000.tsv`.
